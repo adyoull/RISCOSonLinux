@@ -25,6 +25,7 @@ Get the images from **[Releases](../../releases)**. The newest is
 | Generic | Raspberry Pi 3/3B+/CM3, Zero 2 W, 4/400/CM4, 5/500/CM5; Pinebook and Pinebook Pro; UEFI machines (QEMU, ARM boards and servers) | `riscos-generic.img.xz` |
 | UTM | Apple Silicon Macs | `RISC OS 1.0.0093.utm.zip` |
 | Windows Dev Kit 2023 | Snapdragon 8cx Gen 3 ("Project Volterra") only | `riscos-wdk2023.img.xz` |
+| RockPro64 | Pine64 RockPro64 (RK3399), from an SD card or eMMC | `riscos-rockpro64.img.xz` |
 
 `SHA256SUMS` in each release lists the files' checksums.
 
@@ -37,6 +38,7 @@ Linux terminal for the desktop that runs full-screen Linux programs.
 - [Apple Silicon Mac (UTM)](docs/install-utm-mac.md)
 - [Windows Dev Kit 2023](docs/install-dev-kit-2023.md)
 - [Pinebook, Pinebook Pro and other UEFI machines](docs/install-uefi-and-pinebook.md)
+- [RockPro64](docs/install-rockpro64.md)
 
 In short: write the `.img.xz` to a card or USB stick of 4 GB or more with
 [Raspberry Pi Imager](https://www.raspberrypi.com/software/) ("Use custom")
