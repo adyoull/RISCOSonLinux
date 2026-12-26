@@ -11,7 +11,8 @@ His work made it possible:
 The version this is built on is from December 2022, with RISC OS 5.29.
 
 This page says plainly what has been added since, first against his own
-to-do list, then everything else.
+to-do list, then everything else. How the layers fit together is in
+[How RISC OS on Linux works](how-it-works.md).
 
 ## His to-do list
 

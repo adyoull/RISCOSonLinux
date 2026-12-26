@@ -10,6 +10,9 @@ Where the processor can run 32-bit ARM programs (every Raspberry Pi above,
 the Pinebooks, the Dev Kit) RISC OS runs natively, at full speed. Elsewhere
 (an Apple Silicon Mac, most ARM servers) it runs under QEMU.
 
+How it fits together, layer by layer (the HAL, the drivers, Linux's part):
+[How RISC OS on Linux works](docs/how-it-works.md).
+
 ![The desktop with NetSurf](docs/screenshots/1.0.0017/01-desktop-netsurf.png)
 
 This is a **test release**: it runs well on the machines below, but please
@@ -171,6 +174,8 @@ Every item, in full: [What RISC OS on Linux adds to his port](docs/what-we-added
   [Linux port](https://github.com/TimothyEBaldwin/RISC_OS_Linux_Source).
   [What RISC OS on Linux adds to his port](docs/what-we-added.md), item
   by item against his to-do list.
+- **How the layers work**, with the source files for each part:
+  [How RISC OS on Linux works](docs/how-it-works.md).
 - **The images' own parts and how they're built:**
   [riscos-linux](https://github.com/adyoull/riscos-linux).
 - **The packages Updates installs:**
